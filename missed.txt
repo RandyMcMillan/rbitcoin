@@ -2706,3 +2706,41 @@ MISSED   crates/rbitcoin-store/src/scripthash.rs:3357:20: replace > with == in r
 MISSED   crates/rbitcoin-store/src/scripthash.rs:3357:20: replace > with >= in read_alloc_header in 3s build + 21s test
 MISSED   crates/rbitcoin-store/src/scripthash.rs:3357:16: replace + with - in read_alloc_header in 2s build + 21s test
 MISSED   crates/rbitcoin-store/src/scripthash.rs:3357:16: replace + with * in read_alloc_header in 3s build + 21s test
+# 46208885723 1 8bcd0a6ca224f3be442e51a6a203717bb0fd647f
+MISSED   crates/rbitcoin-net/src/seeds.rs:354:51: replace > with >= in learned_addr_time in 90s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:367:23: replace || with && in row_reply_time in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:367:47: replace > with == in row_reply_time in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:367:47: replace > with >= in row_reply_time in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:380:9: delete match arm (NetAddr::Onion{pk:x, ..}, NetAddr::Onion{pk:y, ..}) in same_host in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:381:9: delete match arm (NetAddr::I2p{dest:x, ..}, NetAddr::I2p{dest:y, ..}) in same_host in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:382:9: delete match arm (NetAddr::Cjdns{ip:x, ..}, NetAddr::Cjdns{ip:y, ..}) in same_host in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:383:9: delete match arm (NetAddr::Name{id:x, ..}, NetAddr::Name{id:y, ..}) in same_host in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:380:75: replace == with != in same_host in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:381:75: replace == with != in same_host in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:382:75: replace == with != in same_host in 11s build + 58s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:383:73: replace == with != in same_host in 10s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:783:51: replace * with + in 10s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:783:51: replace * with / in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:783:46: replace * with + in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:792:61: replace < with <= in AddrMan::refresh_seen in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:879:37: replace > with >= in AddrMan::merge_seen_from in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:1063:39: replace > with >= in AddrMan::note_disconnected_addr in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/seeds.rs:1080:62: replace > with >= in AddrMan::stamp_missing_seen_for in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/test_accept.rs:189:15: replace > with >= in package_precheck in 7s build + 57s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:401:47: replace - with / in sh_page_chunk_ranges in 109s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:404:14: replace > with >= in sh_page_chunk_ranges in 12s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:432:59: replace - with / in split_last_chunk_for_extent in 11s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:434:18: replace > with >= in split_last_chunk_for_extent in 12s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:434:34: replace + with - in split_last_chunk_for_extent in 11s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:434:34: replace + with * in split_last_chunk_for_extent in 13s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_pages.rs:492:19: replace > with >= in sh_page_try_append in 13s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_slabs.rs:128:18: replace > with == in encode_slab_payload_into in 104s build + 95s test
+MISSED   crates/rbitcoin-store/src/scripthash_slabs.rs:128:18: replace > with >= in encode_slab_payload_into in 11s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_slabs.rs:131:18: replace < with == in encode_slab_payload_into in 11s build + 95s test
+MISSED   crates/rbitcoin-store/src/scripthash_slabs.rs:131:18: replace < with <= in encode_slab_payload_into in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/scripthash_sorted_head.rs:103:17: replace < with <= in SortedHead::write in 103s build + 95s test
+MISSED   crates/rbitcoin-store/src/scripthash_sorted_head.rs:225:28: replace || with && in SortedHead::locate_rec in 12s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_sorted_head.rs:259:10: replace < with == in pread_file in 11s build + 96s test
+MISSED   crates/rbitcoin-store/src/scripthash_sorted_head.rs:259:10: replace < with <= in pread_file in 12s build + 95s test
+MISSED   crates/rbitcoin-store/src/scripthash_sorted_head.rs:348:18: replace < with <= in read_idx in 13s build + 96s test
+MISSED   crates/rbitcoin-store/src/seg_pair.rs:147:24: replace += with *= in SegDirs::open in 103s build + 95s test

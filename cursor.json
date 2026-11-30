@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 4174,
-  "old_index": 27389,
+  "new_skip": 4533,
+  "old_index": 27849,
   "new_cap_used": true,
-  "run_id": "46208885723",
-  "old_name": "crates/rbitcoin-store/src/store.rs:799:9: replace Store::height_fence_snapshot -> crate::height_fence::HeightFence with Default::default()",
-  "new_len": 11253,
-  "old_len": 30299,
-  "new_remaining": 7079,
-  "old_remaining": 29596,
-  "completed_new": 0,
-  "completed_old": 703
+  "run_id": "46332133413",
+  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:196:13: replace += with -= in decode_body_meta_v17",
+  "new_len": 11402,
+  "old_len": 30263,
+  "new_remaining": 6869,
+  "old_remaining": 29769,
+  "completed_new": 359,
+  "completed_old": 494
 }

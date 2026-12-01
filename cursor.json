@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 4533,
-  "old_index": 28449,
+  "new_skip": 4808,
+  "old_index": 28634,
   "new_cap_used": true,
-  "run_id": "46332133413",
-  "old_name": "crates/rbitcoin-store/src/tx_table/mod.rs:3460:9: replace TxTable::put_pins_encoded -> Result<(Vec<Fk>, Vec<crate::create_loc::CreateLocPair>), StoreError> with Ok((vec![Default::default()], vec![]))",
+  "run_id": "46551396501",
+  "old_name": "crates/rbitcoin-store/src/txid_body.rs:26:53: replace / with %",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 6869,
-  "old_remaining": 29663,
-  "completed_new": 0,
-  "completed_old": 600
+  "new_remaining": 6594,
+  "old_remaining": 30078,
+  "completed_new": 275,
+  "completed_old": 185
 }

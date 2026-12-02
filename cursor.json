@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 4808,
-  "old_index": 29479,
+  "new_skip": 5353,
+  "old_index": 29679,
   "new_cap_used": true,
-  "run_id": "46551396501",
-  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:12:5: replace encode_output_run_secret with ()",
+  "run_id": "46784966999",
+  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:546:9: delete match arm SCRIPT_KIND_V17_EMPTY | SCRIPT_KIND_V17_OP_TRUE | SCRIPT_KIND_V17_P2A in xor_script_kind_v17_payload",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 6594,
-  "old_remaining": 29418,
-  "completed_new": 0,
-  "completed_old": 845
+  "new_remaining": 6049,
+  "old_remaining": 30063,
+  "completed_new": 545,
+  "completed_old": 200
 }

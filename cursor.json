@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
   "new_skip": 5353,
-  "old_index": 29679,
+  "old_index": 75,
   "new_cap_used": true,
   "run_id": "46784966999",
-  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:546:9: delete match arm SCRIPT_KIND_V17_EMPTY | SCRIPT_KIND_V17_OP_TRUE | SCRIPT_KIND_V17_P2A in xor_script_kind_v17_payload",
+  "old_name": "crates/rbitcoin-consensus/src/block/mod.rs:37:9: replace ValidationContext<'a>::at -> Self with Default::default()",
   "new_len": 11402,
   "old_len": 30263,
   "new_remaining": 6049,
-  "old_remaining": 30063,
-  "completed_new": 545,
-  "completed_old": 200
+  "old_remaining": 29604,
+  "completed_new": 0,
+  "completed_old": 659
 }

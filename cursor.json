@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 5353,
-  "old_index": 75,
+  "new_skip": 5504,
+  "old_index": 527,
   "new_cap_used": true,
-  "run_id": "46784966999",
-  "old_name": "crates/rbitcoin-consensus/src/block/mod.rs:37:9: replace ValidationContext<'a>::at -> Self with Default::default()",
+  "run_id": "47009534376",
+  "old_name": "crates/rbitcoin-consensus/src/params.rs:13:5: replace bip34_block_hash -> BlockHash with Default::default()",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 6049,
-  "old_remaining": 29604,
-  "completed_new": 0,
-  "completed_old": 659
+  "new_remaining": 5898,
+  "old_remaining": 29811,
+  "completed_new": 151,
+  "completed_old": 452
 }

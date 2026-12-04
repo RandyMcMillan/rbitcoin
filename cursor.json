@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 5504,
-  "old_index": 2603,
+  "new_skip": 5877,
+  "old_index": 3432,
   "new_cap_used": true,
-  "run_id": "47009534376",
-  "old_name": "crates/rbitcoin-electrum/src/server.rs:3966:55: replace / with * in dispatch_method",
+  "run_id": "47242974416",
+  "old_name": "crates/rbitcoin-ibd/src/ibd/mod.rs:123:5: replace run_due_hygiene with ()",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 5898,
-  "old_remaining": 28187,
-  "completed_new": 0,
-  "completed_old": 2076
+  "new_remaining": 5525,
+  "old_remaining": 29434,
+  "completed_new": 373,
+  "completed_old": 829
 }

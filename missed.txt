@@ -3814,3 +3814,16 @@ MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:3732:26: replace == with != in confirmed_chain_tail in 68s build + 19s test
 MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:788:13: delete field matched from struct Self expression in WitnessLead::retire in 1s build + 11s test
 MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:772:5: replace read_platform_rss -> ProcessRss with Default::default() in 69s build + 19s test
+# 47590498333 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:596:30: replace && with || in log_progress_tick in 99s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:62:41: replace != with == in IbdReorgState::hold_body in 99s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:516:34: replace == with != in extend_valid_header_tip in 3s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with + in HeightIndex::retain_outside in 99s build + 24s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with / in HeightIndex::retain_outside in 3s build + 24s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:58: replace || with && in ActiveMempool::maybe_compact in 11s build + 89s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:37: replace > with == in ActiveMempool::maybe_compact in 11s build + 89s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:80: replace > with == in ActiveMempool::maybe_compact in 10s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2068:52: replace && with || in ActiveMempool::check_truc in 11s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2728:24: delete ! in ActiveMempool::restore_victims in 11s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 11s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 1s build + 1s test

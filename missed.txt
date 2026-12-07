@@ -3827,3 +3827,31 @@ MISSED   crates/rbitcoin-mempool/src/accept.rs:2068:52: replace && with || in Ac
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2728:24: delete ! in ActiveMempool::restore_victims in 11s build + 90s test
 MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 11s build + 90s test
 MISSED   crates/rbitcoin-mempool/src/store.rs:333:9: replace Mempool::clear_dirty with () in 1s build + 1s test
+# 47725895629 1 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:276:9: replace Inflight::script_is_complete -> bool with true in 138s build + 91s test
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:276:9: replace Inflight::script_is_complete -> bool with false in 2s build + 14s test
+MISSED   crates/rbitcoin-query/src/confirm_run/scripts.rs:283:9: replace Inflight::script_wave_arc -> Option<Arc<rbitcoin_consensus::script_pool::Wave>> with None in 11s build + 91s test
+MISSED   crates/rbitcoin-query/src/confirm_run/write.rs:702:8: delete ! in checkpoint_replay_chunk in 131s build + 90s test
+MISSED   crates/rbitcoin-query/src/confirm_run/write.rs:814:45: replace && with || in annotate_slots_from_connected_hash in 12s build + 90s test
+MISSED   crates/rbitcoin-rpc/src/auth.rs:224:21: delete ! in write_token_file in 102s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/auth.rs:232:19: replace match guard e.kind() != std::io::ErrorKind::NotFound with false in write_token_file in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:28:39: replace * with + in 103s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:38:47: replace * with + in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:38:47: replace * with / in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:38:40: replace * with + in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:123:40: replace * with + in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:123:40: replace * with / in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:572:40: replace * with + in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:900:68: replace > with >= in read_unread_body in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:964:9: replace <impl HttpBody for TrackedBody>::is_end_stream -> bool with true in 4s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:964:9: replace <impl HttpBody for TrackedBody>::is_end_stream -> bool with false in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/server.rs:969:9: replace <impl HttpBody for TrackedBody>::size_hint -> SizeHint with Default::default() in 4s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1230:9: replace || with && in knows_header in 102s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/chain.rs:1403:35: replace match guard s == BASIC_FILTER_INDEX with true in getindexinfo in 3s build + 24s test
+MISSED   crates/rbitcoin-rpc/src/methods/mempool.rs:1050:36: replace > with >= in testmempoolaccept_args in 101s build + 24s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:538:44: replace - with + in SnapshotImage::load in 142s build + 107s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:607:9: replace AddressHead::is_dirty -> bool with true in 14s build + 106s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:627:28: replace - with + in AddressHead::write_snapshot in 14s build + 107s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:628:30: replace / with % in AddressHead::write_snapshot in 14s build + 106s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:662:9: replace AddressHead::map_bytes -> u64 with 0 in 15s build + 107s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:662:9: replace AddressHead::map_bytes -> u64 with 1 in 14s build + 107s test

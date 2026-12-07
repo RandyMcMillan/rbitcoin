@@ -3855,3 +3855,12 @@ MISSED   crates/rbitcoin-store/src/address_head.rs:627:28: replace - with + in A
 MISSED   crates/rbitcoin-store/src/address_head.rs:628:30: replace / with % in AddressHead::write_snapshot in 14s build + 106s test
 MISSED   crates/rbitcoin-store/src/address_head.rs:662:9: replace AddressHead::map_bytes -> u64 with 0 in 15s build + 107s test
 MISSED   crates/rbitcoin-store/src/address_head.rs:662:9: replace AddressHead::map_bytes -> u64 with 1 in 14s build + 107s test
+# 47725895629 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-net/src/chain.rs:1288:33: replace || with && in ChainHub::maintain_pool_after_ibd in 8s build + 61s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1714:12: delete ! in ChainHub::chaintips in 118s build + 62s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3219:28: replace && with || in ChainHub::invalidate_block_inner in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3263:13: replace || with && in ChainHub::reconsider_block_inner in 8s build + 62s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3698:42: replace && with || in ChainHub::accept_incoming in 117s build + 62s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5139:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 4s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5144:9: replace ChainHub::take_stored_height_walk_steps -> u64 with 0 in 4s build + 27s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5144:9: replace ChainHub::take_stored_height_walk_steps -> u64 with 1 in 4s build + 26s test

@@ -3926,3 +3926,5 @@ MISSED   crates/rbitcoin-net/src/codec.rs:106:13: replace || with && in FramedMe
 MISSED   crates/rbitcoin-net/src/codec.rs:105:13: replace || with && in FramedMessage::is_inv_like in 5s build + 22s test
 MISSED   crates/rbitcoin-net/src/codec.rs:126:51: replace < with <= in FramedMessage::block_hash_from_header in 4s build + 21s test
 MISSED   crates/rbitcoin-net/src/codec.rs:597:9: delete match arm "filterload" in decode_cmd_payload in 7s build + 21s test
+# 47957939138 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-net/src/netaddr.rs:154:17: replace && with || in ipv4_benchmarking in 3s build + 16s test

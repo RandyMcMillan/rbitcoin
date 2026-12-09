@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
   "new_skip": 7413,
-  "old_index": 10643,
+  "old_index": 11391,
   "new_cap_used": true,
   "run_id": "48200542898",
-  "old_name": "crates/rbitcoin-net/src/peer.rs:1516:5: replace connect_and_handshake_timed -> Result<(VersionMessage, V2Reader, V2Writer, crate::v2::WireBytes, std::net::TcpStream,), NetError, > with Ok((Default::default(), Default::default(), Default::default(), Default::default(), Default::default()))",
+  "old_name": "crates/rbitcoin-net/src/peers.rs:746:9: replace LivePeer::decode_enqueued -> usize with 0",
   "new_len": 11402,
   "old_len": 30263,
   "new_remaining": 3989,
-  "old_remaining": 29935,
-  "completed_new": 404,
-  "completed_old": 328
+  "old_remaining": 29515,
+  "completed_new": 0,
+  "completed_old": 748
 }

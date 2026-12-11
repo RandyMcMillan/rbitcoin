@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
   "new_skip": 8122,
-  "old_index": 12350,
+  "old_index": 12747,
   "new_cap_used": true,
   "run_id": "48686989837",
-  "old_name": "crates/rbitcoin-net/src/seeds.rs:1290:9: replace AddrMan::take_outbound_offset_occupied -> Vec<SocketAddr> with vec![Default::default()]",
+  "old_name": "crates/rbitcoin-net/src/tx_relay.rs:1556:5: replace expired_roots_in -> Vec<Txid> with vec![]",
   "new_len": 11402,
   "old_len": 30263,
   "new_remaining": 3280,
-  "old_remaining": 29894,
-  "completed_new": 271,
-  "completed_old": 369
+  "old_remaining": 29866,
+  "completed_new": 0,
+  "completed_old": 397
 }

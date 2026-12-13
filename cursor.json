@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 8386,
+  "new_skip": 8730,
   "old_index": 13631,
   "new_cap_used": true,
-  "run_id": "48910278678",
+  "run_id": "49049259489",
   "old_name": "crates/rbitcoin-net/src/v2.rs:59:22: replace += with -= in <impl AsyncRead for PrefixedRead<R>>::poll_read",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 3016,
-  "old_remaining": 29579,
-  "completed_new": 0,
-  "completed_old": 684
+  "new_remaining": 2672,
+  "old_remaining": 30263,
+  "completed_new": 344,
+  "completed_old": 0
 }

@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 8730,
-  "old_index": 14150,
+  "new_skip": 9171,
+  "old_index": 14350,
   "new_cap_used": true,
-  "run_id": "49049259489",
-  "old_name": "crates/rbitcoin-node/src/config.rs:382:55: replace << with >> in NodeEnv::from_lookup",
+  "run_id": "49189473388",
+  "old_name": "crates/rbitcoin-node/src/config.rs:2030:13: delete match arm \"max_inbound\" in NodeConfig::apply_kv",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 2672,
-  "old_remaining": 29744,
-  "completed_new": 0,
-  "completed_old": 519
+  "new_remaining": 2231,
+  "old_remaining": 30063,
+  "completed_new": 441,
+  "completed_old": 200
 }

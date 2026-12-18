@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 10456,
-  "old_index": 18289,
+  "new_skip": 10770,
+  "old_index": 18602,
   "new_cap_used": true,
-  "run_id": "49945251073",
-  "old_name": "crates/rbitcoin-query/src/index_writebehind.rs:379:56: replace >= with < in assemble_window_from",
+  "run_id": "50196217575",
+  "old_name": "crates/rbitcoin-query/src/confirm_run/lookup.rs:614:31: replace != with == in load_from_plan_inner",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 946,
-  "old_remaining": 29515,
-  "completed_new": 0,
-  "completed_old": 748
+  "new_remaining": 632,
+  "old_remaining": 29950,
+  "completed_new": 314,
+  "completed_old": 313
 }

@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 10770,
-  "old_index": 20054,
+  "new_skip": 11011,
+  "old_index": 20531,
   "new_cap_used": true,
-  "run_id": "50196217575",
-  "old_name": "crates/rbitcoin-rpc/src/methods/mempool.rs:909:9: delete match arm Some(Value::Bool(true)) in sendrawtransaction_async",
+  "run_id": "50421181538",
+  "old_name": "crates/rbitcoin-store/src/address_head.rs:56:31: replace << with >>",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 632,
-  "old_remaining": 28811,
-  "completed_new": 0,
-  "completed_old": 1452
+  "new_remaining": 391,
+  "old_remaining": 29786,
+  "completed_new": 241,
+  "completed_old": 477
 }

@@ -5540,3 +5540,79 @@ MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:45: replace || with && in r
 MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:20: replace == with != in rpc_to_rest in 3s build + 24s test
 MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:53: replace == with != in rpc_to_rest in 3s build + 24s test
 MISSED   crates/rbitcoin-rpc/src/methods/rest.rs:612:83: replace == with != in rpc_to_rest in 3s build + 24s test
+# 50421181538 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-store/src/address_head.rs:112:14: replace <= with > in note_probe_depth_on_insert in 102s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:115:75: replace + with * in note_probe_depth_on_insert in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:116:10: replace == with != in note_probe_depth_on_insert in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:175:15: replace | with ^ in tag_entry in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:203:35: replace & with ^ in h1_in_page in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:205:26: replace - with + in h1_in_page in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:205:26: replace - with / in h1_in_page in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:206:46: replace & with ^ in h1_in_page in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:206:60: replace - with + in h1_in_page in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:215:24: replace <= with > in h2_in_page in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:216:24: replace - with + in h2_in_page in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:218:20: replace - with + in h2_in_page in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:220:13: replace & with | in h2_in_page in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:237:30: replace | with ^ in probe_index in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:299:9: replace ProbeCands::is_empty -> bool with true in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:299:9: replace ProbeCands::is_empty -> bool with false in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:299:20: replace == with != in ProbeCands::is_empty in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:305:14: replace < with == in ProbeCands::push in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:305:14: replace < with > in ProbeCands::push in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:323:35: replace && with || in <impl PartialEq for ProbeCands>::eq in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:323:20: replace == with != in <impl PartialEq for ProbeCands>::eq in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/address_head.rs:770:51: replace != with == in AddressHead::dump_page_hop in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:145:9: replace ClassCWrite::for_test -> Self with Default::default() in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:171:61: replace * with + in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:171:61: replace * with / in 12s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:171:54: replace * with + in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:171:54: replace * with / in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:330:30: replace == with != in RamSlots::grow in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:343:21: delete ! in RamSlots::grow in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:373:28: replace * with + in RamSlots::committed_bytes in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:373:28: replace * with / in RamSlots::committed_bytes in 12s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:399:18: replace > with >= in BitReserve::commit_words in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:410:44: replace / with * in BitReserve::words in 12s build + 94s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:428:5: replace page_size -> usize with 1 in 15s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:434:18: replace <= with > in page_size in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:455:31: replace | with ^ in map_reserve in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:456:13: delete - in map_reserve in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:472:74: replace | with ^ in commit_prefix in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:481:23: replace || with && in release_reserve in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:493:5: replace map_reserve -> Result<*mut u8, StoreError> with Ok(Default::default()) in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:502:5: replace commit_prefix -> Result<(), StoreError> with Ok(()) in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:502:14: replace == with != in commit_prefix in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:515:5: replace release_reserve with () in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:548:5: replace map_reserve -> Result<*mut u8, StoreError> with Ok(Default::default()) in 14s build + 98s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:553:5: replace commit_prefix -> Result<(), StoreError> with Ok(()) in 14s build + 100s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:623:46: replace != with == in seq_arm in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:623:42: replace & with | in seq_arm in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:623:42: replace & with ^ in seq_arm in 12s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:813:9: replace ArrayTable::is_empty -> bool with true in 14s build + 94s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:813:9: replace ArrayTable::is_empty -> bool with false in 14s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:813:20: replace == with != in ArrayTable::is_empty in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:848:12: delete ! in ArrayTable::peek_slot in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:871:54: replace + with - in ArrayTable::get_pair_sample in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:871:54: replace + with * in ArrayTable::get_pair_sample in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:940:57: replace + with * in ArrayTable::sample_ram in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1142:22: replace < with <= in ArrayTable::write_fd_live in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1147:20: replace < with <= in ArrayTable::write_fd_live in 14s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1167:66: replace * with + in ArrayTable::append_fd in 13s build + 95s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1167:66: replace * with / in ArrayTable::append_fd in 118s build + 96s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1167:59: replace - with + in ArrayTable::append_fd in 13s build + 97s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1167:59: replace - with / in ArrayTable::append_fd in 14s build + 95s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1185:35: replace * with + in ArrayTable::pwrite_zeros in 15s build + 95s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1185:35: replace * with / in ArrayTable::pwrite_zeros in 12s build + 95s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1187:25: replace > with == in ArrayTable::pwrite_zeros in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1190:20: replace += with -= in ArrayTable::pwrite_zeros in 13s build + 94s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1190:20: replace += with *= in ArrayTable::pwrite_zeros in 13s build + 93s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1230:24: replace >= with < in ArrayTable::store_ram in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1250:20: replace > with >= in ArrayTable::truncate in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1260:50: replace + with * in ArrayTable::truncate in 13s build + 92s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1260:60: replace * with + in ArrayTable::truncate in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1260:60: replace * with / in ArrayTable::truncate in 11s build + 91s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1548:46: replace / with % in ArrayTable::flush_dirty_between in 4s build + 8s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1548:46: replace / with * in ArrayTable::flush_dirty_between in 3s build + 8s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1549:18: replace < with <= in ArrayTable::flush_dirty_between in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/array_table.rs:1589:9: replace ArrayTable::flush_async -> Result<(), StoreError> with Ok(()) in 4s build + 9s test

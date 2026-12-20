@@ -1,14 +1,14 @@
 {
   "new_base": "0c500814592097d74fc68bc6d754f397a7a8c32d",
-  "new_skip": 11011,
-  "old_index": 21010,
+  "new_skip": 11295,
+  "old_index": 21130,
   "new_cap_used": true,
-  "run_id": "50421181538",
-  "old_name": "crates/rbitcoin-store/src/bdz.rs:68:9: replace <impl std::fmt::Debug for OccBits>::fmt -> std::fmt::Result with Ok(Default::default())",
+  "run_id": "50561688838",
+  "old_name": "crates/rbitcoin-store/src/bdz.rs:345:9: replace BdzMphf::build_assigned -> Result<Self, StoreError> with Ok(Default::default())",
   "new_len": 11402,
   "old_len": 30263,
-  "new_remaining": 391,
-  "old_remaining": 29784,
-  "completed_new": 0,
-  "completed_old": 479
+  "new_remaining": 107,
+  "old_remaining": 30143,
+  "completed_new": 284,
+  "completed_old": 120
 }

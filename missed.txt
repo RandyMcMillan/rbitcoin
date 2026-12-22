@@ -6238,3 +6238,110 @@ MISSED   crates/rbitcoin-store/src/file.rs:1147:9: replace TableFile::probe_head
 MISSED   crates/rbitcoin-store/src/file.rs:1147:9: replace TableFile::probe_header -> Option<u64> with Some(0) in 3s build + 7s test
 MISSED   crates/rbitcoin-store/src/file.rs:1147:9: replace TableFile::probe_header -> Option<u64> with Some(1) in 3s build + 7s test
 MISSED   crates/rbitcoin-store/src/file.rs:1159:9: replace TableFile::probe -> crate::write_probe::Landing with Default::default() in 3s build + 7s test
+# 50939325709 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-store/src/file.rs:1291:52: replace != with == in TableFile::publish_end in 114s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1313:29: replace || with && in TableFile::publish_locator_end in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1313:24: replace == with != in TableFile::publish_locator_end in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1313:36: replace >= with < in TableFile::publish_locator_end in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1330:21: replace || with && in TableFile::catch_up_header in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1336:21: replace || with && in TableFile::catch_up_header in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1353:25: replace && with || in TableFile::publish_synced_len in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1353:32: replace > with >= in TableFile::publish_synced_len in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1357:35: replace > with >= in TableFile::publish_synced_len in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1366:56: replace && with || in TableFile::catch_up_locator_headers in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1366:31: replace && with || in TableFile::catch_up_locator_headers in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1397:9: replace TableFile::clear_header_cap with () in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1397:52: replace == with != in TableFile::clear_header_cap in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1416:30: replace < with == in TableFile::withhold_locator_header in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1416:30: replace < with > in TableFile::withhold_locator_header in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1416:30: replace < with <= in TableFile::withhold_locator_header in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1443:16: replace > with >= in TableFile::publish_ram_only in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1504:45: replace * with + in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1504:38: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1514:48: replace << with >> in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1518:34: replace * with + in TableFile::ensure_capacity_grow in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:39: replace >= with < in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:58: replace * with + in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:58: replace * with / in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:51: replace * with + in TableFile::ensure_capacity_grow in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:51: replace * with / in TableFile::ensure_capacity_grow in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:44: replace * with + in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1522:44: replace * with / in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:26: replace * with + in TableFile::ensure_capacity_grow in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:26: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:19: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:19: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:48: replace * with + in TableFile::ensure_capacity_grow in 14s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:48: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:41: replace * with + in TableFile::ensure_capacity_grow in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1523:41: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1524:23: replace >= with < in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1524:38: replace * with + in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1524:38: replace * with / in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1524:31: replace * with + in TableFile::ensure_capacity_grow in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1524:31: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:25: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:25: replace * with / in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:18: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:18: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:47: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:47: replace * with / in TableFile::ensure_capacity_grow in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1525:40: replace * with + in TableFile::ensure_capacity_grow in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:25: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:25: replace * with / in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:18: replace * with + in TableFile::ensure_capacity_grow in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:18: replace * with / in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:46: replace * with + in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:46: replace * with / in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:39: replace * with + in TableFile::ensure_capacity_grow in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1527:39: replace * with / in TableFile::ensure_capacity_grow in 13s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1529:30: replace < with <= in TableFile::ensure_capacity_grow in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1593:70: replace < with == in TableFile::grow_to_at_least in 11s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1593:70: replace < with > in TableFile::grow_to_at_least in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1593:70: replace < with <= in TableFile::grow_to_at_least in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1642:55: replace && with || in TableFile::zero_range in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1642:23: delete ! in TableFile::zero_range in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1651:23: replace < with == in TableFile::zero_range in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1651:23: replace < with > in TableFile::zero_range in 12s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1652:31: replace - with + in TableFile::zero_range in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1834:59: delete - in TableFile::durable_sync_overlapped in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1845:89: delete - in TableFile::durable_sync_overlapped in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1906:9: replace TableFile::flush_async -> Result<(), StoreError> with Ok(()) in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1923:16: replace > with < in TableFile::with_bytes in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1932:16: replace == with != in TableFile::advise_dont_need in 13s build + 91s test
+MISSED   crates/rbitcoin-store/src/file.rs:1949:19: replace != with == in TableFile::advise_dont_need in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1972:5: replace ensure_nofile_budget -> (u64, u64) with (0, 1) in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1972:5: replace ensure_nofile_budget -> (u64, u64) with (1, 0) in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1972:5: replace ensure_nofile_budget -> (u64, u64) with (1, 1) in 12s build + 88s test
+MISSED   crates/rbitcoin-store/src/file.rs:1992:44: replace || with && in ensure_nofile_budget_at_least in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1992:32: replace == with != in ensure_nofile_budget_at_least in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1992:61: replace == with != in ensure_nofile_budget_at_least in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1998:19: replace > with == in ensure_nofile_budget_at_least in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:1998:19: replace > with < in ensure_nofile_budget_at_least in 11s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:1998:19: replace > with >= in ensure_nofile_budget_at_least in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2001:71: replace != with == in ensure_nofile_budget_at_least in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2014:17: replace < with == in ensure_nofile_budget_at_least in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2014:17: replace < with > in ensure_nofile_budget_at_least in 11s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2014:17: replace < with <= in ensure_nofile_budget_at_least in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:2122:47: replace == with != in take_no_punch_hole in 111s build + 89s test
+MISSED   crates/rbitcoin-store/src/file.rs:2134:33: replace | with & in try_punch_hole in 17s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2134:33: replace | with ^ in try_punch_hole in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/file.rs:2137:15: replace == with != in try_punch_hole in 12s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:69:9: replace SealedFuse8::fingerprint_bytes -> usize with 1 in 107s build + 91s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:74:9: replace SealedFuse8::fingerprint_heap_bytes -> usize with 0 in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:121:24: replace < with > in open_file in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:167:15: replace > with == in parse_v2_geometry in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:167:15: replace > with >= in parse_v2_geometry in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:167:28: replace * with + in parse_v2_geometry in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:167:21: replace * with + in parse_v2_geometry in 12s build + 89s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:170:22: replace < with > in parse_v2_geometry in 11s build + 91s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:173:28: replace || with && in parse_v2_geometry in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:188:65: replace * with + in parse_v2_geometry in 13s build + 90s test
+MISSED   crates/rbitcoin-store/src/fuse8_filter.rs:188:65: replace * with / in parse_v2_geometry in 14s build + 91s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:69:17: replace | with ^ in pack_multi in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:284:19: replace += with *= in MultiList::collect in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:285:22: replace > with == in MultiList::collect in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:285:22: replace > with >= in MultiList::collect in 3s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:327:9: replace MultiList::flush -> Result<(), StoreError> with Ok(()) in 4s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:332:9: replace MultiList::flush_async -> Result<(), StoreError> with Ok(()) in 4s build + 7s test
+MISSED   crates/rbitcoin-store/src/hashhead.rs:425:14: replace < with <= in read_page in 3s build + 7s test

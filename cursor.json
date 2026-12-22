@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 30490,
+  "old_index": 31237,
   "new_cap_used": false,
-  "run_id": "50704848959",
-  "old_name": "crates/rbitcoin-store/src/coord_io.rs:20:9: replace CoordSharedLock::enter -> Self with Default::default()",
+  "run_id": "50939325709",
+  "old_name": "crates/rbitcoin-store/src/file.rs:1250:9: replace TableFile::write_at_pwrite -> Result<(), StoreError> with Ok(())",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 41040,
+  "old_remaining": 40918,
   "completed_new": 0,
-  "completed_old": 625
+  "completed_old": 747
 }

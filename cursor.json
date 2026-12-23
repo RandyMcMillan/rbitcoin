@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 32213,
+  "old_index": 32828,
   "new_cap_used": false,
   "run_id": "51212901834",
-  "old_name": "crates/rbitcoin-store/src/height_fence.rs:28:9: replace FenceRun::contains -> bool with true",
+  "old_name": "crates/rbitcoin-store/src/input.rs:450:54: replace - with + in Input::body_end_for_count",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 41071,
+  "old_remaining": 41050,
   "completed_new": 0,
-  "completed_old": 594
+  "completed_old": 615
 }

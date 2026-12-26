@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 35740,
+  "old_index": 36616,
   "new_cap_used": false,
   "run_id": "51873643555",
-  "old_name": "crates/rbitcoin-store/src/scripthash_slabs.rs:28:5: replace slab_class_for_packed_len -> Option<u8> with None",
+  "old_name": "crates/rbitcoin-store/src/spend_annotate.rs:32:5: replace decide_annotate -> Result<AnnotateOp, StoreError> with Ok(Default::default())",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 40851,
+  "old_remaining": 40789,
   "completed_new": 0,
-  "completed_old": 814
+  "completed_old": 876
 }

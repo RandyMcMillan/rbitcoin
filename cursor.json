@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 40595,
+  "old_index": 41193,
   "new_cap_used": false,
   "run_id": "52649847576",
-  "old_name": "crates/rbitcoin-store/src/scripthash_unlink.rs:129:9: replace ScriptHashTable::unlink_creates -> Result<bool, StoreError> with Ok(true)",
+  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:1002:16: replace >= with < in scan_packed_p2tr_outs",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 41159,
+  "old_remaining": 41067,
   "completed_new": 0,
-  "completed_old": 506
+  "completed_old": 598
 }

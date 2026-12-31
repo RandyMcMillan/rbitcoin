@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 41193,
+  "old_index": 550,
   "new_cap_used": false,
-  "run_id": "52649847576",
-  "old_name": "crates/rbitcoin-store/src/tx_table/packed.rs:1002:16: replace >= with < in scan_packed_p2tr_outs",
+  "run_id": "52874020277",
+  "old_name": "crates/rbitcoin-consensus/src/clock.rs:29:9: replace NodeClock::note_connection_attempt with ()",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 41067,
+  "old_remaining": 40643,
   "completed_new": 0,
-  "completed_old": 598
+  "completed_old": 1022
 }

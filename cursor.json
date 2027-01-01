@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 4694,
+  "old_index": 5730,
   "new_cap_used": false,
   "run_id": "53065678558",
-  "old_name": "crates/rbitcoin-ibd/src/ibd/assign.rs:821:52: replace * with /",
+  "old_name": "crates/rbitcoin-ibd/src/ibd/dial.rs:820:23: replace > with == in disconnect_stalled_block_peers_at",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 40091,
+  "old_remaining": 40629,
   "completed_new": 0,
-  "completed_old": 1574
+  "completed_old": 1036
 }

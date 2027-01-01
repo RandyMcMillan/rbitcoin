@@ -8213,3 +8213,26 @@ MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with + in colle
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with / in collect_height_band in 2s build + 15s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with + in rewind_densify_scan_lo in 2s build + 15s test
 MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with / in rewind_densify_scan_lo in 2s build + 14s test
+# 53065678558 2 1aa49e01bf7a38e0e734a435bd788445a6861531
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:97:43: replace -= with += in BodyPresence::unnote in 73s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:97:43: replace -= with /= in BodyPresence::unnote in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:45: replace -= with += in BodyPresence::unnote in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:45: replace -= with /= in BodyPresence::unnote in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:241:9: replace BodyPresence::heap_bytes -> u64 with 0 in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:241:9: replace BodyPresence::heap_bytes -> u64 with 1 in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:243:13: replace + with - in BodyPresence::heap_bytes in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:243:13: replace + with * in BodyPresence::heap_bytes in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:304:22: replace -= with += in BodyPresence::hygiene_retain in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:305:22: replace -= with += in BodyPresence::hygiene_retain in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:348:44: replace > with == in ConfirmFeed::set_unproven_bounds in 72s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:348:44: replace > with < in ConfirmFeed::set_unproven_bounds in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:348:44: replace > with >= in ConfirmFeed::set_unproven_bounds in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:572:17: replace || with && in ConfirmFeed::finish_inner in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:650:40: replace <= with > in ConfirmFeed::clear in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 0 in 71s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1235:5: replace take_lookup_wave_faults -> u64 with 1 in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1572:13: replace < with <= in split_wave_into_load_batches_kind in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3448:84: replace != with == in spawn_confirm_engine in 71s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3709:25: replace > with >= in take_unproven_lead_at in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3715:30: replace > with >= in take_unproven_lead_at in 2s build + 19s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3744:19: replace > with >= in take_unproven_lead_at in 2s build + 19s test

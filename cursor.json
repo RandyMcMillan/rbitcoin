@@ -1,14 +1,14 @@
 {
   "new_base": "1aa49e01bf7a38e0e734a435bd788445a6861531",
   "new_skip": 0,
-  "old_index": 6691,
+  "old_index": 7663,
   "new_cap_used": false,
   "run_id": "53225636175",
-  "old_name": "crates/rbitcoin-ibd/src/ibd/header_walk.rs:2210:11: replace == with != in fold_stored_anchor",
+  "old_name": "crates/rbitcoin-ibd/src/ibd/peer_chain.rs:261:57: delete ! in PeerChain::note_headers",
   "new_len": 0,
   "old_len": 41665,
   "new_remaining": 0,
-  "old_remaining": 40704,
+  "old_remaining": 40693,
   "completed_new": 0,
-  "completed_old": 961
+  "completed_old": 972
 }
